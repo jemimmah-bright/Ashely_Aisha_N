@@ -2607,6 +2607,157 @@ textarea.form-control {
   .modal-body {
     padding: 24px 22px;
   }
+
+  .about-quote-card {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    margin-top: 16px;
+    max-width: 100%;
+  }
+
+  .portfolio-card__head {
+    flex-wrap: wrap;
+  }
+
+  .service-card__footer {
+    flex-wrap: wrap;
+  }
+
+  .brand__name {
+    font-size: 1.12rem;
+  }
+
+  .hero__trust {
+    gap: 18px 24px;
+  }
+
+  .hero__eyebrow {
+    font-size: 0.64rem;
+    letter-spacing: 0.14em;
+    padding: 7px 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .hero__visual {
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .portrait-arch {
+    width: min(290px, 92%);
+    padding: 10px;
+  }
+
+  .portrait-arch::before {
+    display: none;
+  }
+
+  .hero-badge {
+    position: static;
+    max-width: 100%;
+    width: min(290px, 92%);
+    text-align: center;
+    border-left: 0;
+    border-top: 3px solid var(--gold-500);
+  }
+
+  .hero__ctas {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero__ctas .btn {
+    width: 100%;
+  }
+
+  .impact-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .impact-item {
+    padding: 12px 8px;
+    border-bottom: 1px solid var(--ivory-200);
+  }
+
+  .impact-item:last-child {
+    border-bottom: 0;
+  }
+
+  .exp-role {
+    font-size: 1.4rem;
+  }
+
+  .exp-card__header {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .exp-toggle-icon {
+    justify-self: end;
+    margin-top: -8px;
+  }
+
+  .filter-tabs {
+    gap: 8px;
+  }
+
+  .filter-tab {
+    padding: 8px 14px;
+    font-size: 0.7rem;
+  }
+
+  .contact-channel {
+    padding: 16px;
+    gap: 14px;
+  }
+
+  .contact-channel__icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .form-submit-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .form-submit-row .btn,
+  .modal-actions .btn {
+    width: 100%;
+  }
+
+  .form-alert {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .whatsapp-float {
+    right: 14px;
+    bottom: 14px;
+    padding: 12px;
+  }
+
+  .whatsapp-float:hover {
+    padding: 12px;
+  }
+
+  .whatsapp-float:hover .whatsapp-float__label {
+    max-width: 0;
+    margin-left: 0;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
