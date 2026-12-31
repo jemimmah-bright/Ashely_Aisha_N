@@ -1,0 +1,4 @@
+/* Base entry reset — main design system lives in src/styles/luxury.css */
+body {
+  margin: 0;
+}
